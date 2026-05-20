@@ -1,0 +1,15 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Framework\framework\src\main\AndroidManifest.xml:2:1-5:12
+INJECTED from D:\RJB\CubismSdkForJava-5-r.4.1\Framework\framework\src\main\AndroidManifest.xml:2:1-5:12
+	package
+		ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Framework\framework\src\main\AndroidManifest.xml:3:3-44
+		INJECTED from D:\RJB\CubismSdkForJava-5-r.4.1\Framework\framework\src\main\AndroidManifest.xml
+uses-sdk
+INJECTED from D:\RJB\CubismSdkForJava-5-r.4.1\Framework\framework\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\RJB\CubismSdkForJava-5-r.4.1\Framework\framework\src\main\AndroidManifest.xml
+INJECTED from D:\RJB\CubismSdkForJava-5-r.4.1\Framework\framework\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from D:\RJB\CubismSdkForJava-5-r.4.1\Framework\framework\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\RJB\CubismSdkForJava-5-r.4.1\Framework\framework\src\main\AndroidManifest.xml

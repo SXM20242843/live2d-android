@@ -1,0 +1,211 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\main\AndroidManifest.xml:2:1-17:12
+MERGED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\main\AndroidManifest.xml:2:1-17:12
+INJECTED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml:2:1-40:12
+INJECTED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml:2:1-40:12
+INJECTED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml:2:1-40:12
+MERGED from [Live2DCubismCore.aar] C:\Users\SXM\.gradle\caches\transforms-4\1d5ace920f8fd9b07600bb770be2beec\transformed\jetified-Live2DCubismCore\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.4.0] C:\Users\SXM\.gradle\caches\transforms-4\a47b3bd32a3b50439fc4135f29195383\transformed\material-1.4.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\SXM\.gradle\caches\transforms-4\8ee95c3cc32bd34033a25967cd2cc928\transformed\constraintlayout-2.0.1\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat:1.3.1] C:\Users\SXM\.gradle\caches\transforms-4\f6e3d2a3701cea3e7c5da60c1e45be93\transformed\appcompat-1.3.1\AndroidManifest.xml:17:1-24:12
+MERGED from [:Framework:framework] D:\RJB\CubismSdkForJava-5-r.4.1\Framework\framework\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\70bedaa5e51c8a53eb34da91078410ef\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\SXM\.gradle\caches\transforms-4\9681eabde4daf47e180581c8ae4213f4\transformed\fragment-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.2.4] C:\Users\SXM\.gradle\caches\transforms-4\53b27d6082849bd3dbe8f3368ee47cc8\transformed\jetified-activity-1.2.4\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat-resources:1.3.1] C:\Users\SXM\.gradle\caches\transforms-4\63e6800cc51a6c58e65eb5b6f45cf3b5\transformed\jetified-appcompat-resources-1.3.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\6a5c96da0379f3122f0e9873a2f00575\transformed\drawerlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\SXM\.gradle\caches\transforms-4\f83f36afd5e386b1a1384f88028f24fc\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\0da01548beaf04f44498d1f9496a3ee6\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\SXM\.gradle\caches\transforms-4\d2599cf0f0018b8a860aee276185f4cd\transformed\transition-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\SXM\.gradle\caches\transforms-4\a7f249066ef9f3e42ef05356a95b7844\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\SXM\.gradle\caches\transforms-4\a3b5dd6939a5371002ed1d18f514e3ad\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\24902623dab23e600ddd05ca2360ce22\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\2bc70fc86bfe627aa306328d51e852c1\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\0a5dabc711e9d96d44bb64839ec99dae\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\SXM\.gradle\caches\transforms-4\a29d5aa6ee73117368db9f71d709b439\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\1e52103c4d4664d24976c38a792782de\transformed\customview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.5.0] C:\Users\SXM\.gradle\caches\transforms-4\e677951a4080d34fe31af6377061bc14\transformed\core-1.5.0\AndroidManifest.xml:17:1-26:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\04c59513fb9da40bbda96ab820e2a3db\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.3.1] C:\Users\SXM\.gradle\caches\transforms-4\33ad75c6213164028bc3a0b9c5db4338\transformed\jetified-lifecycle-viewmodel-savedstate-2.3.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.savedstate:savedstate:1.1.0] C:\Users\SXM\.gradle\caches\transforms-4\d49bc41a38295e2d06877c50cd2b51ee\transformed\jetified-savedstate-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.3.1] C:\Users\SXM\.gradle\caches\transforms-4\770250f20cc8a2c802d0783b4b0e06fb\transformed\lifecycle-runtime-2.3.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.3.1] C:\Users\SXM\.gradle\caches\transforms-4\6a54273c0e0bd46a21dca9cc2703c183\transformed\lifecycle-viewmodel-2.3.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\505edf08669ee48f3ef6ab8a267e7331\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\SXM\.gradle\caches\transforms-4\4e824d0b5f9ec0612b0b2e43b2275982\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\d418d72a2a8707a7d237145cfb7db4c4\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\SXM\.gradle\caches\transforms-4\d76771af74c760a705cae8a6b5afb3d9\transformed\lifecycle-livedata-2.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.3.1] C:\Users\SXM\.gradle\caches\transforms-4\b2fcfe8ef29437da9bfb8e63468ddf07\transformed\lifecycle-livedata-core-2.3.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.1.0] C:\Users\SXM\.gradle\caches\transforms-4\8cda0e2d02f33f8b25cfcac07ad06d04\transformed\core-runtime-2.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\cb627b806d7e3962fe6eb8394cddc75e\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\a0f2b3a11da372dc8c6c378fac735a9f\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\37b96e99b50cea44051a9a2045f13d22\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\3860bf2eba4bdbe35fa84fa278c9623f\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\ec4dc70ae59624ff7c3ff0021a296898\transformed\jetified-annotation-experimental-1.0.0\AndroidManifest.xml:17:1-24:12
+	package
+		INJECTED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml
+	android:versionCode
+		INJECTED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\main\AndroidManifest.xml:2:11-69
+uses-feature#0x00020000
+ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\main\AndroidManifest.xml:4:3-6:30
+MERGED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\main\AndroidManifest.xml:4:3-6:30
+MERGED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\main\AndroidManifest.xml:4:3-6:30
+	android:glEsVersion
+		ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\main\AndroidManifest.xml:5:5-37
+	android:required
+		ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\main\AndroidManifest.xml:6:5-28
+application
+ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\main\AndroidManifest.xml:8:3-15:17
+MERGED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\main\AndroidManifest.xml:8:3-15:17
+MERGED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\main\AndroidManifest.xml:8:3-15:17
+INJECTED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml:11:3-38:17
+MERGED from [com.google.android.material:material:1.4.0] C:\Users\SXM\.gradle\caches\transforms-4\a47b3bd32a3b50439fc4135f29195383\transformed\material-1.4.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.4.0] C:\Users\SXM\.gradle\caches\transforms-4\a47b3bd32a3b50439fc4135f29195383\transformed\material-1.4.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\SXM\.gradle\caches\transforms-4\8ee95c3cc32bd34033a25967cd2cc928\transformed\constraintlayout-2.0.1\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\SXM\.gradle\caches\transforms-4\8ee95c3cc32bd34033a25967cd2cc928\transformed\constraintlayout-2.0.1\AndroidManifest.xml:9:5-20
+MERGED from [androidx.core:core:1.5.0] C:\Users\SXM\.gradle\caches\transforms-4\e677951a4080d34fe31af6377061bc14\transformed\core-1.5.0\AndroidManifest.xml:24:5-89
+MERGED from [androidx.core:core:1.5.0] C:\Users\SXM\.gradle\caches\transforms-4\e677951a4080d34fe31af6377061bc14\transformed\core-1.5.0\AndroidManifest.xml:24:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\SXM\.gradle\caches\transforms-4\4e824d0b5f9ec0612b0b2e43b2275982\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\SXM\.gradle\caches\transforms-4\4e824d0b5f9ec0612b0b2e43b2275982\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.5.0] C:\Users\SXM\.gradle\caches\transforms-4\e677951a4080d34fe31af6377061bc14\transformed\core-1.5.0\AndroidManifest.xml:24:18-86
+	android:supportsRtl
+		ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\main\AndroidManifest.xml:13:5-31
+	android:label
+		ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\main\AndroidManifest.xml:11:5-37
+	android:roundIcon
+		ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\main\AndroidManifest.xml:12:5-50
+	android:icon
+		ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\main\AndroidManifest.xml:10:5-39
+	android:allowBackup
+		ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\main\AndroidManifest.xml:9:5-31
+	android:theme
+		ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\main\AndroidManifest.xml:14:5-52
+	android:usesCleartextTraffic
+		ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml:17:7-42
+uses-permission#android.permission.INTERNET
+ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml:4:3-65
+	android:name
+		ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml:4:20-62
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml:5:3-69
+	android:name
+		ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml:5:20-66
+activity#com.live2d.demo.full.MainActivity
+ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml:20:5-36:16
+	android:screenOrientation
+		ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml:23:9-45
+	android:exported
+		ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml:24:9-32
+	android:configChanges
+		ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml:22:9-70
+	android:name
+		ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml:21:9-42
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml:26:7-29:23
+action#android.intent.action.MAIN
+ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml:27:9-61
+	android:name
+		ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml:27:17-58
+category#android.intent.category.LAUNCHER
+ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml:28:9-69
+	android:name
+		ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml:28:19-66
+intent-filter#action:name:com.rjb.live2d.OPEN_GUIDE+category:name:android.intent.category.DEFAULT
+ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml:31:7-34:23
+action#com.rjb.live2d.OPEN_GUIDE
+ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml:32:9-60
+	android:name
+		ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml:32:17-57
+category#android.intent.category.DEFAULT
+ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml:33:9-68
+	android:name
+		ADDED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml:33:19-65
+uses-sdk
+INJECTED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml
+INJECTED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml
+MERGED from [Live2DCubismCore.aar] C:\Users\SXM\.gradle\caches\transforms-4\1d5ace920f8fd9b07600bb770be2beec\transformed\jetified-Live2DCubismCore\AndroidManifest.xml:5:5-44
+MERGED from [Live2DCubismCore.aar] C:\Users\SXM\.gradle\caches\transforms-4\1d5ace920f8fd9b07600bb770be2beec\transformed\jetified-Live2DCubismCore\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.4.0] C:\Users\SXM\.gradle\caches\transforms-4\a47b3bd32a3b50439fc4135f29195383\transformed\material-1.4.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.4.0] C:\Users\SXM\.gradle\caches\transforms-4\a47b3bd32a3b50439fc4135f29195383\transformed\material-1.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\SXM\.gradle\caches\transforms-4\8ee95c3cc32bd34033a25967cd2cc928\transformed\constraintlayout-2.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\SXM\.gradle\caches\transforms-4\8ee95c3cc32bd34033a25967cd2cc928\transformed\constraintlayout-2.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat:1.3.1] C:\Users\SXM\.gradle\caches\transforms-4\f6e3d2a3701cea3e7c5da60c1e45be93\transformed\appcompat-1.3.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.3.1] C:\Users\SXM\.gradle\caches\transforms-4\f6e3d2a3701cea3e7c5da60c1e45be93\transformed\appcompat-1.3.1\AndroidManifest.xml:20:5-22:41
+MERGED from [:Framework:framework] D:\RJB\CubismSdkForJava-5-r.4.1\Framework\framework\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:Framework:framework] D:\RJB\CubismSdkForJava-5-r.4.1\Framework\framework\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\70bedaa5e51c8a53eb34da91078410ef\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\70bedaa5e51c8a53eb34da91078410ef\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\SXM\.gradle\caches\transforms-4\9681eabde4daf47e180581c8ae4213f4\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\SXM\.gradle\caches\transforms-4\9681eabde4daf47e180581c8ae4213f4\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.2.4] C:\Users\SXM\.gradle\caches\transforms-4\53b27d6082849bd3dbe8f3368ee47cc8\transformed\jetified-activity-1.2.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.2.4] C:\Users\SXM\.gradle\caches\transforms-4\53b27d6082849bd3dbe8f3368ee47cc8\transformed\jetified-activity-1.2.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.3.1] C:\Users\SXM\.gradle\caches\transforms-4\63e6800cc51a6c58e65eb5b6f45cf3b5\transformed\jetified-appcompat-resources-1.3.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.3.1] C:\Users\SXM\.gradle\caches\transforms-4\63e6800cc51a6c58e65eb5b6f45cf3b5\transformed\jetified-appcompat-resources-1.3.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\6a5c96da0379f3122f0e9873a2f00575\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\6a5c96da0379f3122f0e9873a2f00575\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\SXM\.gradle\caches\transforms-4\f83f36afd5e386b1a1384f88028f24fc\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\SXM\.gradle\caches\transforms-4\f83f36afd5e386b1a1384f88028f24fc\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\0da01548beaf04f44498d1f9496a3ee6\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\0da01548beaf04f44498d1f9496a3ee6\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\SXM\.gradle\caches\transforms-4\d2599cf0f0018b8a860aee276185f4cd\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\SXM\.gradle\caches\transforms-4\d2599cf0f0018b8a860aee276185f4cd\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\SXM\.gradle\caches\transforms-4\a7f249066ef9f3e42ef05356a95b7844\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\SXM\.gradle\caches\transforms-4\a7f249066ef9f3e42ef05356a95b7844\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\SXM\.gradle\caches\transforms-4\a3b5dd6939a5371002ed1d18f514e3ad\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\SXM\.gradle\caches\transforms-4\a3b5dd6939a5371002ed1d18f514e3ad\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\24902623dab23e600ddd05ca2360ce22\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\24902623dab23e600ddd05ca2360ce22\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\2bc70fc86bfe627aa306328d51e852c1\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\2bc70fc86bfe627aa306328d51e852c1\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\0a5dabc711e9d96d44bb64839ec99dae\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\0a5dabc711e9d96d44bb64839ec99dae\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\SXM\.gradle\caches\transforms-4\a29d5aa6ee73117368db9f71d709b439\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\SXM\.gradle\caches\transforms-4\a29d5aa6ee73117368db9f71d709b439\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\1e52103c4d4664d24976c38a792782de\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\1e52103c4d4664d24976c38a792782de\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.5.0] C:\Users\SXM\.gradle\caches\transforms-4\e677951a4080d34fe31af6377061bc14\transformed\core-1.5.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.5.0] C:\Users\SXM\.gradle\caches\transforms-4\e677951a4080d34fe31af6377061bc14\transformed\core-1.5.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\04c59513fb9da40bbda96ab820e2a3db\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\04c59513fb9da40bbda96ab820e2a3db\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.3.1] C:\Users\SXM\.gradle\caches\transforms-4\33ad75c6213164028bc3a0b9c5db4338\transformed\jetified-lifecycle-viewmodel-savedstate-2.3.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.3.1] C:\Users\SXM\.gradle\caches\transforms-4\33ad75c6213164028bc3a0b9c5db4338\transformed\jetified-lifecycle-viewmodel-savedstate-2.3.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.1.0] C:\Users\SXM\.gradle\caches\transforms-4\d49bc41a38295e2d06877c50cd2b51ee\transformed\jetified-savedstate-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.1.0] C:\Users\SXM\.gradle\caches\transforms-4\d49bc41a38295e2d06877c50cd2b51ee\transformed\jetified-savedstate-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.3.1] C:\Users\SXM\.gradle\caches\transforms-4\770250f20cc8a2c802d0783b4b0e06fb\transformed\lifecycle-runtime-2.3.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.3.1] C:\Users\SXM\.gradle\caches\transforms-4\770250f20cc8a2c802d0783b4b0e06fb\transformed\lifecycle-runtime-2.3.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.3.1] C:\Users\SXM\.gradle\caches\transforms-4\6a54273c0e0bd46a21dca9cc2703c183\transformed\lifecycle-viewmodel-2.3.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.3.1] C:\Users\SXM\.gradle\caches\transforms-4\6a54273c0e0bd46a21dca9cc2703c183\transformed\lifecycle-viewmodel-2.3.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\505edf08669ee48f3ef6ab8a267e7331\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\505edf08669ee48f3ef6ab8a267e7331\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\SXM\.gradle\caches\transforms-4\4e824d0b5f9ec0612b0b2e43b2275982\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\SXM\.gradle\caches\transforms-4\4e824d0b5f9ec0612b0b2e43b2275982\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\d418d72a2a8707a7d237145cfb7db4c4\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\d418d72a2a8707a7d237145cfb7db4c4\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\SXM\.gradle\caches\transforms-4\d76771af74c760a705cae8a6b5afb3d9\transformed\lifecycle-livedata-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\SXM\.gradle\caches\transforms-4\d76771af74c760a705cae8a6b5afb3d9\transformed\lifecycle-livedata-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.3.1] C:\Users\SXM\.gradle\caches\transforms-4\b2fcfe8ef29437da9bfb8e63468ddf07\transformed\lifecycle-livedata-core-2.3.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.3.1] C:\Users\SXM\.gradle\caches\transforms-4\b2fcfe8ef29437da9bfb8e63468ddf07\transformed\lifecycle-livedata-core-2.3.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] C:\Users\SXM\.gradle\caches\transforms-4\8cda0e2d02f33f8b25cfcac07ad06d04\transformed\core-runtime-2.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] C:\Users\SXM\.gradle\caches\transforms-4\8cda0e2d02f33f8b25cfcac07ad06d04\transformed\core-runtime-2.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\cb627b806d7e3962fe6eb8394cddc75e\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\cb627b806d7e3962fe6eb8394cddc75e\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\a0f2b3a11da372dc8c6c378fac735a9f\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\a0f2b3a11da372dc8c6c378fac735a9f\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\37b96e99b50cea44051a9a2045f13d22\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\37b96e99b50cea44051a9a2045f13d22\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\3860bf2eba4bdbe35fa84fa278c9623f\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\3860bf2eba4bdbe35fa84fa278c9623f\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\ec4dc70ae59624ff7c3ff0021a296898\transformed\jetified-annotation-experimental-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.annotation:annotation-experimental:1.0.0] C:\Users\SXM\.gradle\caches\transforms-4\ec4dc70ae59624ff7c3ff0021a296898\transformed\jetified-annotation-experimental-1.0.0\AndroidManifest.xml:20:5-22:41
+	android:targetSdkVersion
+		INJECTED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\RJB\CubismSdkForJava-5-r.4.1\Sample\src\Full\AndroidManifest.xml

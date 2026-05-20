@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.live2d.demo.Sample-mergeFullDebugResources-17:/values-w600dp-land-v13/values-w600dp-land-v13.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\SXM\\.gradle\\caches\\transforms-4\\a47b3bd32a3b50439fc4135f29195383\\transformed\\material-1.4.0\\res\\values-w600dp-land-v13\\values-w600dp-land-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "54",
+                        "endOffsets": "105"
+                    }
+                }
+            ]
+        }
+    ]
+}
